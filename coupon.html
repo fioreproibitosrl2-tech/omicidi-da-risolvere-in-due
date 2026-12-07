@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="it"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Generatore di Coupon d'amore — Omicidi da risolvere in due</title>
+<style>
+  body { margin:0; background:#efece5; color:#191919; font-family: Georgia, 'Times New Roman', serif;
+         display:flex; justify-content:center; padding:24px 14px; }
+  .card { background:#fff; max-width:560px; width:100%; border-radius:14px; padding:28px 26px 34px;
+           box-shadow:0 2px 14px rgba(0,0,0,.18); }
+  .band { background:#111; color:#fff; border-radius:9px; padding:12px 16px; font-weight:bold;
+           letter-spacing:.5px; text-align:center; font-size:17px; text-transform:uppercase; }
+  .kick { font-size:13px; letter-spacing:1.2px; text-transform:uppercase; color:#555; margin:22px 0 10px; font-weight:bold; }
+  p.clue { font-size:19px; line-height:1.55; font-style:italic; }
+  .foot { margin-top:26px; font-size:12.5px; color:#777; text-align:center; }
+</style></head><body><div class="card">
+<div class="band">Generatore di Coupon d'amore</div>
+<div class="kick">Tocca per pescare la posta in gioco</div>
+<p style="text-align:center">
+<button onclick="pick('soft')" style="font-size:18px;padding:12px 18px;margin:6px;border-radius:10px;border:1px solid #999;background:#fff">Coupon soft</button>
+<button onclick="pick('hot')" style="font-size:18px;padding:12px 18px;margin:6px;border-radius:10px;border:1px solid #999;background:#111;color:#fff">Coupon hot</button>
+</p>
+<p class="clue" id="out" style="text-align:center;min-height:60px">&nbsp;</p>
+<script>
+const SOFT = ["Una cena cucinata da me", "Massaggio rilassante di 20 minuti", "Colazione a letto", "Serata film a tua scelta", "Passeggiata al tramonto con gelato", "Una lettera scritta a mano", "Balliamo in cucina, canzone tua", "Giornata senza telefoni, solo noi", "Picnic a sorpresa", "Un weekend deciso da te"];
+const HOT = ["Scegli tu cosa indosso stasera", "Massaggio dove vuoi tu, 30 minuti", "Una fantasia raccontata ad alta voce", "Per una sera comando io", "Per una sera comandi tu", "Bendati: i primi 15 minuti sono miei", "Doccia insieme, luci basse", "Il tuo desiderio soft esaudito entro domenica", "Spogliarello con la tua canzone", "Notte senza regole... con safe word"];
+function pick(t){ const arr = t==='hot' ? HOT : SOFT;
+  document.getElementById('out').textContent = arr[Math.floor(Math.random()*arr.length)]; }
+</script>
+<div class="foot">Omicidi da risolvere in due · Vera Nardi</div>
+</div></body></html>
